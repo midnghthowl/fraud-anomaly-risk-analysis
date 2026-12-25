@@ -1,7 +1,5 @@
 # Fraud and Anomaly Risk Analysis on Credit Card Transaction
 
-## Overview
-
 **Fraud and Anomaly Risk Analysis** is a Data Science and Machine Learning project focused on analyzing financial transactions to identify suspicious activities, uncover fraudulent behavior patterns, detect anomalous transactions, and investigate the factors associated with transaction fraud risk.
 
 Using the [Fraud Detection Transactions Dataset](https://www.kaggle.com/datasets/samayashar/fraud-detection-transactions-dataset) from Kaggle, this project explores transaction characteristics and behavioral patterns to understand how fraudulent activities differ from legitimate transactions.
